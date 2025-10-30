@@ -139,13 +139,24 @@
 </table>
 
 > [!Note]
-> "Checkpoint" already contains all the components. If you download a checkpoint, you do **not** need to download the other modules.
-
-> [!Important]
-> For RTX 50s, you should download the **fp4** version of Nunchaku models.
+> "Checkpoint" already contains all the components<br>If you download a checkpoint, you do **not** need to download the other modules
 
 > [!Tip]
-> GGUF is always the slowest because it involves dequantization during inference.
+> - Put **Checkpoint** / **UNet** / **DiT** in `~webui\models\Stable-diffusion`
+> - Put **Text Encoders** in `~webui\models\text_encoder`
+> - Put **VAE** in `~webui\models\VAE`
 
-> [!Important]
-> GGUF version of `qwen2.5` does **not** support `img2img`
+> [!WARNING]
+> Nunchaku version of `Qwen-Image` does **not** support LoRA currently
+
+> [!CAUTION]
+> For RTX 50s, download the **fp4** version of Nunchaku models instead
+
+> [!WARNING]
+> GGUF version of the `qwen2.5` *(text encoder)* does **not** support `img2img` / `inpaint`
+
+> [!Tip]
+> GGUF is always the slowest because it involves dequantization during inference
+
+> [!NOTE]
+> `classic` branch only supports **SD1** and **SDXL**
