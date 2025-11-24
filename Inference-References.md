@@ -5,7 +5,7 @@
 </p>
 
 **Additional Resources**
-- [EazyNegative](https://civitai.com/models/7808/easynegative)
+- [EasyNegative](https://civitai.com/models/7808/easynegative)
 
 <br>
 
@@ -23,6 +23,10 @@
 <img src="assets\Flux.jpg" width=1024>
 </p>
 
+> [!Note]
+> - **Flux-Dev** should keep CFG at `1.0`
+> - **Flux-Schnell** and **Chroma** should use regular CFG values
+
 <br>
 
 ## Qwen
@@ -33,6 +37,9 @@
 
 **Additional Resources**
 - [Rebalance](https://civitai.com/models/2064895/qwen-rebalance-v10)
+
+> [!Note]
+> - Keep CFG at `1.0` when using **Lightning** model ; otherwise use regular CFG values
 
 <br>
 
