@@ -62,6 +62,11 @@
 ## Wan I2V
 
 <p align="center">
-🚧
-<!-- <img src="assets\Wan_I2V.jpg" width=1024> -->
+<img src="assets\Wan_I2V.jpg" width=1024>
 </p>
+
+**Additional Resources**
+- [Wan 2.2 I2V Lightx2v](https://huggingface.co/lightx2v/Wan2.2-Distill-Loras)
+
+> [!Tip]
+> When using **fp8_scaled** or **gguf** models with LoRA, set **Diffusion in Low Bits** to `Automatic (fp16 LoRA)`
