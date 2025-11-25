@@ -1,6 +1,5 @@
-<h2 align="center">
-Improve Inference Speed by 10% for Free
-</h2>
+<h3 align="center"><i>10% Speed Up</i></h3>
+<p align="right"><sup><b><i>for Free<b><i></sup></p>
 
 #### Prerequisite
 
