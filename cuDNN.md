@@ -23,6 +23,9 @@ Improve Inference Speed by 10% for Free
 4. ...
 5. Profit!
 
+> [!Caution]
+> `cu130` has only been verified on the **Classic** branch; for **Neo** branch, you may need to manually install the dependencies *(**e.g.** Nunchaku)*
+
 <hr>
 
 - **Credit:** https://github.com/comfyanonymous/ComfyUI/issues/10758
