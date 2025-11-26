@@ -7,7 +7,7 @@
     <th>VAE</th>
   </tr>
   <tr align="center">
-    <td><b>SD 1.5</b></td>
+    <td><b>SD1</b></td>
     <td>
       <a href="https://civitai.com/models">CivitAI</a>
     </td>
@@ -119,7 +119,7 @@
       </ul>
     </td>
     <td rowspan="2" align="center">
-      (Wan 2.1) <a href="https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors">vae</a>
+      <a href="https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors">wan_2.1_vae</a>
     </td>
   </tr>
   <tr>
@@ -141,7 +141,7 @@
       </ul>
     </td>
     <td rowspan="2" align="center">
-      <a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors">qwen2.5_fp8_scaled</a>
+      <a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors">qwen_2.5_vl_7b<br>fp8_scaled</a>
     </td>
     <td rowspan="2" align="center">
       <a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a>
@@ -186,7 +186,7 @@
       </ul>
     </td>
     <td align="center">
-      <a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/Text_Encoder/gemma_2_2b_fp16.safetensors">gemma2-2b</a>
+      <a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/Text_Encoder/gemma_2_2b_fp16.safetensors">gemma_2_2b<br>fp16</a>
     </td>
     <td align="center">
       (Flux) <a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/Vae/vae.safetensors">vae</a>
@@ -202,14 +202,11 @@
 > - Put **Text Encoders** in `~webui\models\text_encoder`
 > - Put **VAE** in `~webui\models\VAE`
 
-> [!CAUTION]
-> For RTX 50s, download the **fp4** version of Nunchaku models instead
-
-> [!WARNING]
-> GGUF version of the `qwen2.5` *(text encoder)* does **not** support `img2img` / `inpaint`
-
-> [!NOTE]
+> [!Important]
 > `classic` branch only supports **SD1** and **SDXL**
 
-> [!Tip]
-> GGUF is always the slowest because it involves dequantization during inference
+> [!Warning]
+> GGUF versions of the `qwen2.5` *(text encoder)* do **not** support `img2img` / `inpaint`
+
+> [!Caution]
+> For Nunchaku, download the **fp4** versions if using RTX 50s; otherwise download the **int4** versions
