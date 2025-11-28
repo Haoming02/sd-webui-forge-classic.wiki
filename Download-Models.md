@@ -192,6 +192,19 @@
       (Flux) <a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/Vae/vae.safetensors">vae</a>
     </td>
   </tr>
+  <tr align="center">
+    <td><b>Z-Image-Turbo</b></td>
+    <td>N/A</td>
+    <td>
+      <a href="https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors">bf16</a>
+    </td>
+    <td>
+      <a href="https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/text_encoders/qwen_3_4b.safetensors">qwen_3_4b</a>
+    </td>
+    <td>
+      (Flux) <a href="https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/vae/ae.safetensors">ae</a>
+    </td>
+  </tr>
 </table>
 
 > [!Note]
