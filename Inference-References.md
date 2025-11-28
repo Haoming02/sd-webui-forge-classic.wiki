@@ -4,10 +4,11 @@
 <img src="assets\SD1.jpg" width=1024>
 </p>
 
-**Additional Resources**
+**Resources**
+- [Realistic Vision](https://civitai.com/models/4201?modelVersionId=130072)
 - [EasyNegative](https://civitai.com/models/7808/easynegative)
 
-<br>
+<br><hr><br>
 
 ## SDXL
 
@@ -15,7 +16,10 @@
 <img src="assets\SDXL.jpg" width=1024>
 </p>
 
-<br>
+**Resources**
+- [Evenly Mix](https://civitai.com/models/1568837?modelVersionId=2099823)
+
+<br><hr><br>
 
 ## Flux
 
@@ -23,25 +27,44 @@
 <img src="assets\Flux.jpg" width=1024>
 </p>
 
-> [!Note]
-> - **Flux-Dev** should keep CFG at `1.0`
-> - **Flux-Schnell** and **Chroma** should use regular CFG values
+**Resources**
+- [Flux.1 Krea Dev (Nunchaku)](https://huggingface.co/nunchaku-tech/nunchaku-flux.1-krea-dev/tree/main)
 
-<br>
+<br><hr><br>
 
-## Qwen
+## Flux-Kontext
+
+<p align="center">
+<img src="assets\Flux-Kontext.jpg" width=1024>
+</p>
+
+**Resources**
+- [Flux.1 Kontext Dev (Nunchaku)](https://huggingface.co/nunchaku-tech/nunchaku-flux.1-kontext-dev/tree/main)
+
+<br><hr><br>
+
+## Qwen-Image
 
 <p align="center">
 <img src="assets\Qwen.jpg" width=1024>
 </p>
 
-**Additional Resources**
-- [Rebalance](https://civitai.com/models/2064895/qwen-rebalance-v10)
+**Resources**
+- [Qwen-Image (Nunchaku)](https://huggingface.co/nunchaku-tech/nunchaku-qwen-image/tree/main)
+- [Lenovo UltraReal](https://civitai.com/models/1662740?modelVersionId=2106185)
 
-> [!Note]
-> - Keep CFG at `1.0` when using **Lightning** model ; otherwise use regular CFG values
+<br><hr><br>
 
-<br>
+## Qwen-Image-Edit
+
+<p align="center">
+<img src="assets\Qwen-Edit.jpg" width=1024>
+</p>
+
+**Resources**
+- [Qwen-Image-Edit-251115 (Nunchaku)](https://huggingface.co/nunchaku-tech/nunchaku-qwen-image-edit-2509/tree/main/lightning-251115)
+
+<br><hr><br>
 
 ## Lumina
 
@@ -49,7 +72,21 @@
 <img src="assets\Lumina.jpg" width=1024>
 </p>
 
-<br>
+**Resources**
+- [Neta Yume v3.5](https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/tree/main)
+
+<br><hr><br>
+
+## Z-Image
+
+<p align="center">
+<img src="assets\Z_Turbo.jpg" width=1024>
+</p>
+
+**Resources**
+- [Z-Image-Turbo](https://huggingface.co/Comfy-Org/z_image_turbo/tree/main/split_files)
+
+<br><hr><br>
 
 ## Wan T2I
 
@@ -57,7 +94,10 @@
 <img src="assets\Wan_T2I.jpg" width=1024>
 </p>
 
-<br>
+**Resources**
+- [Wan 2.2 T2V](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/tree/main/split_files)
+
+<br><hr><br>
 
 ## Wan I2V
 
@@ -65,8 +105,13 @@
 <img src="assets\Wan_I2V.jpg" width=1024>
 </p>
 
-**Additional Resources**
+**Resources**
+- [Wan 2.2 I2V](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/tree/main/split_files)
 - [Wan 2.2 I2V Lightx2v](https://huggingface.co/lightx2v/Wan2.2-Distill-Loras)
 
-> [!Tip]
-> When using **fp8_scaled** or **gguf** models with LoRA, set **Diffusion in Low Bits** to `Automatic (fp16 LoRA)`
+<br><hr><br>
+
+## Important Notes
+
+- When using **distilled** models *(**e.g.** `Flux-Dev`, `Lightning`, `Lightx2v`)*, set **CFG** to `1.0` and use low `Steps`
+- When using **fp8_scaled** or **gguf** models with LoRA, set **Diffusion in Low Bits** to `Automatic (fp16 LoRA)`
