@@ -16,14 +16,15 @@
 
 1. Install `torch==2.9.1+cu130` to the WebUI
 2. Go to the `bin` folder of the cuDNN directory
-    > **e.g.** C:\Program Files\NVIDIA\CUDNN\v9.16\bin\13.0
-3. Copy the **8** `.dll` files into the PyTorch library *(override)*
-    > **e.g.** ~\sd-webui-forge-classic\venv\Lib\site-packages\torch\lib
+    > **e.g.** `C:\Program Files\NVIDIA\CUDNN\v9.16\bin\13.0`
+3. Copy all **8** `.dll` files into the PyTorch library *(override)*
+    > **e.g.** `~\sd-webui-forge-classic\venv\Lib\site-packages\torch\lib`
 4. ...
 5. Profit!
 
 > [!Caution]
-> `cu130` has only been verified on the **Classic** branch; for **Neo** branch, you may need to manually install the dependencies *(**e.g.** Nunchaku)*
+> - `cu130` has only been verified on the **Classic** branch; for **Neo** branch, you may need to manually install the dependencies *(**e.g.** Nunchaku)*
+> - `cuDNN 9.17.0` is **not** tested
 
 <hr>
 
