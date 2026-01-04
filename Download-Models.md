@@ -138,6 +138,9 @@
         <li>
           <a href="https://huggingface.co/jayn7/Z-Image-Turbo-GGUF/tree/main">gguf</a>
         </li>
+        <li>
+          <a href="https://huggingface.co/nunchaku-tech/nunchaku-z-image-turbo/tree/main">nunchaku</a>
+        </li>
       </ul>
     </td>
     <td>
