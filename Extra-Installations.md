@@ -1,6 +1,51 @@
+> *If you don't understand, just go ask ChatGPT or something...*
+
+<br>
+
 ## Github Desktop
 
-🚧
+> `Github Desktop` provides a simple **G**raphical **U**ser **I**nterface to easily clone / update / downgrade / switch branch for `git` repositories
+
+- Download and Install from the [Official Site](https://desktop.github.com/download/)
+
+<p align="center">
+<img width=512 src="./assets/tutorials/desktop.png">
+</p>
+
+- The UI will show the modified files and their differences; non-developers can just ignore them
+
+#### Add
+
+- If you already cloned a repository, go to `File/Add local repository...`, and give it the path to the folder
+- You can click on `Current repository` to change the repository to manage
+
+#### Clone
+
+- To clone *(**i.e.** download)* a new repository, go to `File/Clone repository...`, select the **URL** option, and give it the URL to the repository
+- You can click on `Current repository` to change the repository to manage
+
+#### Update
+
+- To update the current repository, click on `Fetch origin` first. If a new commit is available, the button will become `Pull origin`. Click again to update to the latest commit.
+
+#### Downgrade
+
+- If an update breaks a feature, click on `History`, find the last working commit, right click, then `Checkout commit`
+- To receive updates again, click on `Current branch`, and select the original branch again
+
+#### Switch
+
+- When there is a development branch, click on `Fetch origin` first, then click on the `Current branch` to see the list of all Branches. Simply click on the branch of choice to participate in the testing.
+
+> [!Tip]
+> If you modified the `webui-user.bat`, remember to select the **Bring my changes** option
+
+> [!Warning]
+> Do not switch between **classic** and **neo** branch
+
+<br>
+<hr>
+<br>
 
 ## Sage Attention
 
@@ -23,6 +68,23 @@
 ```bash
 set TORCH_COMMAND=pip install torch==2.4.1+cu121 torchvision==0.19.1+cu121 --extra-index-url https://download.pytorch.org/whl/cu121
 ```
+
+<br>
+<hr>
+<br>
+
+## Git
+
+1. Go to **git** 's [Install Page](https://git-scm.com/install/windows)
+2. Click on `Git for Windows/x64 Setup` to download the `.exe`
+3. Install *(you can leave every option at default)*
+4. Verify by running `git` in a console
+    - Search `cmd`
+    - Type in `git` ; Enter
+
+<p align="center">
+<img width=384 src="./assets/tutorials/git.png">
+</p>
 
 ## UV
 
@@ -62,6 +124,10 @@ set TORCH_COMMAND=pip install torch==2.4.1+cu121 torchvision==0.19.1+cu121 --ext
 <p align="center">
 <img width=384 src="./assets/tutorials/ffmpeg.png">
 </p>
+
+<br>
+<hr>
+<br>
 
 ## PATH
 
