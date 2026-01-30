@@ -191,11 +191,14 @@
         <li><a href="https://huggingface.co/nunchaku-tech/nunchaku-qwen-image/tree/main">nunchaku</a></li>
       </ul>
     </td>
-    <td rowspan="2" align="center">
-      <p>
+    <td rowspan="2">
+      <p align="center">
         <ins><b>qwen_2.5_vl_7b</b></ins>
       </p>
-      <a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors">fp8_scaled</a>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors">fp8_scaled</a></li>
+        <li><a href="https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/tree/main">gguf</a></li>
+      </ul>
     </td>
     <td rowspan="2" align="center"><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a></td>
   </tr>
@@ -216,11 +219,11 @@
 > - Put **Text Encoders** in `~webui\models\text_encoder`
 > - Put **VAE** in `~webui\models\VAE`
 
-> [!Important]
-> For Nunchaku, download the **fp4** versions if using RTX 50s; otherwise download the **int4** versions
+> [!Note]
+> To use GGUF version of the `qwen2.5` *(text encoder)*, you will need to download and select the `mmproj` file too
 
-> [!Warning]
-> GGUF versions of the `qwen2.5` *(text encoder)* do **not** support `img2img` / `inpaint`
+> [!Important]
+> For Nunchaku, download the **fp4** version if you have a RTX 50s GPU; otherwise download the **int4** version
 
 > [!Caution]
-> `_fp8mixed` version of models is currently **not** supported; please use `_fp8_scaled` or `gguf` versions instead
+> `nvfp4` and `_fp8mixed` versions of models are **not** supported; please use `_fp8_scaled` or `gguf` versions instead
