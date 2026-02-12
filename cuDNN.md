@@ -23,7 +23,7 @@
 5. Profit!
 
 > [!Caution]
-> `cuDNN 9.17.0` is **not** tested
+> `torch==2.10.0` and `cuDNN 9.17.0` are **not** tested...
 
 <hr>
 

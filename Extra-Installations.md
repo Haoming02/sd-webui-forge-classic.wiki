@@ -44,20 +44,36 @@
 > Do not switch between **classic** and **neo** branch
 
 <br>
-<hr>
 <br>
 
 ## Sage Attention
 
-🚧
+- **Windows:**
+    - https://github.com/woct0rdho/SageAttention/releases
+
+- **Linux:**
+
+```python
+pip install sageattention==2.2.0
+```
 
 ## Triton
 
-🚧
+- **Windows:**
+
+```bash
+pip install triton-windows
+```
+
+- **Linux:**
+
+```bash
+pip install triton
+```
 
 ## Flash Attention
 
-🚧
+- https://github.com/mjun0812/flash-attention-prebuild-wheels/releases
 
 ## Older PyTorch
 
@@ -70,7 +86,6 @@ set TORCH_COMMAND=pip install torch==2.4.1+cu121 torchvision==0.19.1+cu121 --ext
 ```
 
 <br>
-<hr>
 <br>
 
 ## Git
@@ -126,7 +141,6 @@ set TORCH_COMMAND=pip install torch==2.4.1+cu121 torchvision==0.19.1+cu121 --ext
 </p>
 
 <br>
-<hr>
 <br>
 
 ## PATH
