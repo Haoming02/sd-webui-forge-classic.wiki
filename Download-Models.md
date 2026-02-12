@@ -25,13 +25,13 @@
     <td>
       <ul>
         <li><a href="https://huggingface.co/neta-art/Neta-Lumina/blob/main/neta-lumina-v1.0-all-in-one.safetensors">Neta-Lumina</a></li>
-        <li><a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/NetaYumev35_pretrained_all_in_one.safetensors">NetaYume-Lumina</a></li>
+        <li><a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/NetaYume_v4_all_in_one.safetensors">NetaYume-Lumina</a></li>
       </ul>
     </td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/neta-art/Neta-Lumina/blob/main/Unet/neta-lumina-v1.0.safetensors">Neta-Lumina</a></li>
-        <li><a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/Unet/v3_5/pretrained/NetaYumev35_pretrained_unet.safetensors">NetaYume-Lumina</a></li>
+        <li><a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/Unet/v4/NetaYumev4_unet.safetensors">NetaYume-Lumina</a></li>
       </ul>
     </td>
     <td align="center">
@@ -72,13 +72,12 @@
       <ul>
         <li><a href="https://huggingface.co/comfyanonymous/flux_text_encoders/blob/main/t5xxl_fp16.safetensors">fp16</a></li>
         <li><a href="https://huggingface.co/comfyanonymous/flux_text_encoders/blob/main/t5xxl_fp8_e4m3fn_scaled.safetensors">fp8_scaled</a></li>
-        <li><a href="https://huggingface.co/nunchaku-tech/nunchaku-t5/blob/main/awq-int4-flux.1-t5xxl.safetensors">nunchaku</a></li>
       </ul>
     </td>
   </tr>
   <tr>
     <td align="center"><b>Flux-Kontext</b></td>
-    <td rowspan="9" align="center">N/A</td>
+    <td rowspan="10" align="center">N/A</td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/flux1-kontext-dev_ComfyUI/blob/main/split_files/diffusion_models/flux1-dev-kontext_fp8_scaled.safetensors">fp8_scaled</a></li>
@@ -200,7 +199,7 @@
         <li><a href="https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/tree/main">gguf</a></li>
       </ul>
     </td>
-    <td rowspan="2" align="center"><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a></td>
+    <td rowspan="3" align="center"><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a></td>
   </tr>
   <tr>
     <td align="center"><b>Qwen-Image-Edit</b></td>
@@ -212,6 +211,16 @@
       </ul>
     </td>
   </tr>
+  <tr>
+    <td align="center"><b>Anima</b></td>
+    <td align="center"><a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/diffusion_models/anima-preview.safetensors">bf16</a></td>
+    <td align="center">
+      <p>
+        <ins><b>qwen_3_0.6b</b></ins>
+      </p>
+      <a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors">bf16</a>
+    </td>
+  </tr>
 </table>
 
 > [!Tip]
@@ -220,7 +229,7 @@
 > - Put **VAE** in `~webui\models\VAE`
 
 > [!Note]
-> To use GGUF version of the `qwen2.5` *(text encoder)*, you will need to download and select the `mmproj` file too
+> To use the GGUF version of `qwen_2.5_vl_7b` for `img2img`, you will need to download and select the `mmproj` file too
 
 > [!Important]
 > For Nunchaku, download the **fp4** version if you have a RTX 50s GPU; otherwise download the **int4** version
