@@ -75,6 +75,14 @@ pip install triton
 
 - https://github.com/mjun0812/flash-attention-prebuild-wheels/releases
 
+## Radial Attention
+
+- **Windows:**
+    - https://github.com/woct0rdho/SpargeAttn/releases
+
+- **Linux:**
+    - https://github.com/thu-ml/SpargeAttn
+
 ## Older PyTorch
 
 1. Navigate to the WebUI directory
@@ -82,7 +90,7 @@ pip install triton
 3. Add the following command *(before the `call webui.bat` line)* to specify the older version:
 
 ```bash
-set TORCH_COMMAND=pip install torch==2.4.1+cu121 torchvision==0.19.1+cu121 --extra-index-url https://download.pytorch.org/whl/cu121
+set TORCH_COMMAND=pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 --extra-index-url https://download.pytorch.org/whl/cu124
 ```
 
 <br>
