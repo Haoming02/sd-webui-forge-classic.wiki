@@ -139,6 +139,7 @@
       </p>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/text_encoders/qwen_3_8b.safetensors">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors">fp8mixed</a></li>
         <li><a href="https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main">gguf</a></li>
       </ul>
     </td>
@@ -213,7 +214,7 @@
   </tr>
   <tr>
     <td align="center"><b>Anima</b></td>
-    <td align="center"><a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/diffusion_models/anima-preview.safetensors">bf16</a></td>
+    <td align="center"><a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/diffusion_models/anima-preview2.safetensors">bf16</a></td>
     <td align="center">
       <p>
         <ins><b>qwen_3_0.6b</b></ins>
@@ -229,10 +230,7 @@
 > - Put **VAE** in `~webui\models\VAE`
 
 > [!Note]
-> To use the GGUF version of `qwen_2.5_vl_7b` for `img2img`, you will need to download and select the `mmproj` file too
+> To use the **GGUF** version of `qwen_2.5_vl_7b` for `img2img`, you need to download and select the `mmproj` file too
 
 > [!Important]
-> For Nunchaku, download the **fp4** version if you have a RTX 50s GPU; otherwise download the **int4** version
-
-> [!Caution]
-> `nvfp4` and `_fp8mixed` versions of models are **not** supported; please use `_fp8_scaled` or `gguf` versions instead
+> For **Nunchaku**, download the `fp4` version when using a RTX 50+ GPU ; otherwise download the `int4` version
