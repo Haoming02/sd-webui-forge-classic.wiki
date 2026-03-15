@@ -87,10 +87,10 @@ pip install triton
 
 1. Navigate to the WebUI directory
 2. Edit the `webui-user.bat` file
-3. Add the following command *(before the `call webui.bat` line)* to specify the older version:
+3. Add the following command *(in one line ; above the `call webui.bat` line)* to specify the older version:
 
 ```bash
-set TORCH_COMMAND=pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 --extra-index-url https://download.pytorch.org/whl/cu124
+set TORCH_COMMAND=pip install torch==2.10.0+cu126 torchvision==0.25.0+cu126 --extra-index-url https://download.pytorch.org/whl/cu126
 ```
 
 <br>
