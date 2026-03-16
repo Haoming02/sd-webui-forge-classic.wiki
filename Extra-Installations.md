@@ -46,6 +46,10 @@
 <br>
 <br>
 
+## Insightface
+
+- https://github.com/Gourieff/Assets/tree/main/Insightface
+
 ## Sage Attention
 
 - **Windows:**
