@@ -1,4 +1,4 @@
-> *If you don't understand, just go ask ChatGPT or something...*
+> *If you don't understand, just go ask a LLM or something...*
 
 <br>
 
@@ -57,8 +57,13 @@
 
 - **Linux:**
 
-```python
-pip install sageattention==2.2.0
+```bash
+cd sd-webui-forge-neo
+source venv/bin/activate
+cd ..
+git clone https://github.com/thu-ml/sageattention
+cd SageAttention
+python setup.py install
 ```
 
 ## Triton
