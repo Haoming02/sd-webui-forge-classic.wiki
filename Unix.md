@@ -69,10 +69,11 @@ chmod +x ./webui-user.sh
 > [!Note]
 > For **Linux**, you may need to install additional development tools (**e.g.** `gcc`)
 
-<hr>
-
 > [!Tip]
 > If you get the following error:
 > > Cannot locate TCMalloc. Do you have tcmalloc or google-perftool installed on your system? (improves CPU memory usage)
 >
 > Run: `sudo apt install google-perftools`
+
+> [!Important]
+> **None** of the attention package works on **macOS**...
