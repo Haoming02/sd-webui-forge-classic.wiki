@@ -1,5 +1,5 @@
 > [!Tip]
-> All screenshots below also contain **Infotext**, which include the name and hash of the model used, the prompts, and the parameters
+> All screenshots below also contain **Infotext**, which includes the name and the hash of the model used, the prompts, and the parameters
 
 <br>
 
@@ -89,3 +89,6 @@
 
 > [!Important]
 > When using **distilled** models *(**e.g.** `Flux-Dev`, `Lightning`, `Lightx2v`)*, set **CFG** to `1.0`
+
+> [!Warning]
+> `Flux.2-Klein` does **not** support regular `img2img`
