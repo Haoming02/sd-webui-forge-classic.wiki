@@ -123,7 +123,7 @@
         <li><a href="https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/blob/main/flux-2-klein-4b-fp8.safetensors">fp8_scaled</a></li>
       </ul>
     </td>
-    <td rowspan="2" align="center"><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/vae/flux2-vae.safetensors">flux2-vae</a></td>
+    <td rowspan="3" align="center"><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/vae/flux2-vae.safetensors">flux2-vae</a></td>
   </tr>
   <tr>
     <td align="center"><b>Flux.2-Klein 9B</b></td>
@@ -141,6 +141,23 @@
         <li><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/text_encoders/qwen_3_8b.safetensors">bf16</a></li>
         <li><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors">fp8mixed</a></li>
         <li><a href="https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main">gguf</a></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ernie-Image</b></td>
+    <td>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/ERNIE-Image/tree/main/diffusion_models">bf16</a></li>
+        <li><a href="https://huggingface.co/Bedovyy/ERNIE-Image-Quantized/tree/main">fp8_scaled</a></li>
+      </ul>
+    </td>
+    <td>
+      <p align="center">
+        <ins><b>ministral-3-3b</b></ins>
+      </p>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/ERNIE-Image/blob/main/text_encoders/ministral-3-3b.safetensors">bf16</a></li>
       </ul>
     </td>
   </tr>
