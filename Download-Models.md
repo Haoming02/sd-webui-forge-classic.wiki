@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td align="center"><b>Flux-Kontext</b></td>
-    <td rowspan="10" align="center">N/A</td>
+    <td rowspan="11" align="center">N/A</td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/flux1-kontext-dev_ComfyUI/blob/main/split_files/diffusion_models/flux1-dev-kontext_fp8_scaled.safetensors">fp8_scaled</a></li>
@@ -208,9 +208,9 @@
     <td align="center"><b>Qwen-Image</b></td>
     <td>
       <ul>
-        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/diffusion_models/qwen_image_fp8_e4m3fn.safetensors">fp8</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/diffusion_models/qwen_image_2512_fp8_e4m3fn.safetensors">fp8</a></li>
         <li><a href="https://huggingface.co/city96/Qwen-Image-gguf/tree/main">gguf</a></li>
-        <li><a href="https://huggingface.co/nunchaku-tech/nunchaku-qwen-image/tree/main">nunchaku</a></li>
+        <li><a href="https://huggingface.co/nunchaku-ai/nunchaku-qwen-image/tree/main">nunchaku</a></li>
       </ul>
     </td>
     <td rowspan="2">
@@ -228,15 +228,15 @@
     <td align="center"><b>Qwen-Image-Edit</b></td>
     <td>
       <ul>
-        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/blob/main/split_files/diffusion_models/qwen_image_edit_2509_fp8_e4m3fn.safetensors">fp8</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/blob/main/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors">fp8mixed</a></li>
         <li><a href="https://huggingface.co/QuantStack/Qwen-Image-Edit-2509-GGUF/tree/main">gguf</a></li>
-        <li><a href="https://huggingface.co/nunchaku-tech/nunchaku-qwen-image-edit-2509/tree/main/lightning-251115">nunchaku</a></li>
+        <li><a href="https://huggingface.co/nunchaku-ai/nunchaku-qwen-image-edit-2509/tree/main/lightning-251115">nunchaku</a></li>
       </ul>
     </td>
   </tr>
   <tr>
     <td align="center"><b>Anima</b></td>
-    <td align="center"><a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/diffusion_models/anima-preview2.safetensors">bf16</a></td>
+    <td align="center"><a href="https://huggingface.co/circlestone-labs/Anima/tree/main/split_files/diffusion_models">bf16</a></td>
     <td align="center">
       <p>
         <ins><b>qwen_3_0.6b</b></ins>
