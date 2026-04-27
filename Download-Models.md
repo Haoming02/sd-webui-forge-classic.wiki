@@ -123,7 +123,12 @@
         <li><a href="https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/blob/main/flux-2-klein-4b-fp8.safetensors">fp8_scaled</a></li>
       </ul>
     </td>
-    <td rowspan="3" align="center"><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/vae/flux2-vae.safetensors">flux2-vae</a></td>
+    <td rowspan="3">
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/vae/flux2-vae.safetensors">flux2-vae</a></li>
+        <li><a href="https://huggingface.co/black-forest-labs/FLUX.2-small-decoder/blob/main/full_encoder_small_decoder.safetensors">small_decoder</a></li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center"><b>Flux.2-Klein 9B</b></td>
