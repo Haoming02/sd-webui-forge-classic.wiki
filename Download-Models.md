@@ -222,7 +222,12 @@
         <li><a href="https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/tree/main">gguf</a></li>
       </ul>
     </td>
-    <td rowspan="3" align="center"><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a></td>
+    <td rowspan="3">
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a></li>
+        <li><a href="https://huggingface.co/Anzhc/Qwen2D-VAE/blob/main/Qwen2D_VAE.safetensors">Qwen2D_VAE</a></li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center"><b>Qwen-Image-Edit</b></td>
