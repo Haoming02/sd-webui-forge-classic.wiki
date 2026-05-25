@@ -69,9 +69,11 @@ chmod +x ./webui-user.sh
 > [!Note]
 > For **Linux**, you may need to install additional development tools (**e.g.** `gcc`)
 
+> [!Note]
+> For **macOS**, you may need to uncomment the `TORCH_COMMAND` line to install regular PyTorch instead of the CUDA variant
+
 > [!Tip]
-> If you get the error `Cannot locate TCMalloc`<br>
-> Run `sudo apt install google-perftools`
+> If you get the error `Cannot locate TCMalloc`, try install `libtcmalloc-minimal4`
 
 > [!Important]
-> **None** of the attention package works on **macOS**...
+> **None** of the attention packages works on **macOS**...
