@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td align="center"><b>Flux-Kontext</b></td>
-    <td rowspan="11" align="center">N/A</td>
+    <td rowspan="12" align="center">N/A</td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/flux1-kontext-dev_ComfyUI/blob/main/split_files/diffusion_models/flux1-dev-kontext_fp8_scaled.safetensors">fp8_scaled</a></li>
@@ -247,6 +247,29 @@
         <ins><b>qwen_3_0.6b</b></ins>
       </p>
       <a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors">bf16</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>PiD</b></td>
+    <td>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models">mxfp8</a></li>
+      </ul>
+    </td>
+    <td>
+      <p align="center">
+        <ins><b>gemma_2_2b_it</b></ins>
+      </p>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/blob/main/text_encoders/gemma_2_2b_it_elm_bf16.safetensors">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/blob/main/text_encoders/gemma_2_2b_it_elm_fp8_scaled.safetensors">fp8_scaled</a></li>
+      </ul>
+    </td>
+    <td>
+      <p align="center">
+        <b>Model Dependent</b>
+      </p>
     </td>
   </tr>
 </table>
