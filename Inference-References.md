@@ -108,6 +108,16 @@
 
 <br>
 
+## PiD
+
+<p align="center">
+<img src="assets\ref\PiD.jpeg" width=1024>
+</p>
+
+- [pid_flux1_512_to_2048 (mxfp8)](https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models)
+
+<br>
+
 ## Wan 2.2
 
 ##### T2I
