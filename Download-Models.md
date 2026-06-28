@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td align="center"><b>Flux-Kontext</b></td>
-    <td rowspan="12" align="center">N/A</td>
+    <td rowspan="13" align="center">N/A</td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/flux1-kontext-dev_ComfyUI/blob/main/split_files/diffusion_models/flux1-dev-kontext_fp8_scaled.safetensors">fp8_scaled</a></li>
@@ -157,13 +157,11 @@
         <li><a href="https://huggingface.co/Bedovyy/ERNIE-Image-Quantized/tree/main">fp8_scaled</a></li>
       </ul>
     </td>
-    <td>
-      <p align="center">
+    <td align="center">
+      <p>
         <ins><b>ministral-3-3b</b></ins>
       </p>
-      <ul>
-        <li><a href="https://huggingface.co/Comfy-Org/ERNIE-Image/blob/main/text_encoders/ministral-3-3b.safetensors">bf16</a></li>
-      </ul>
+      <a href="https://huggingface.co/Comfy-Org/ERNIE-Image/blob/main/text_encoders/ministral-3-3b.safetensors">bf16</a>
     </td>
   </tr>
   <tr>
@@ -222,7 +220,7 @@
         <li><a href="https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/tree/main">gguf</a></li>
       </ul>
     </td>
-    <td rowspan="3">
+    <td rowspan="4">
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors">qwen_image_vae</a></li>
         <li><a href="https://huggingface.co/Anzhc/Qwen2D-VAE/blob/main/Qwen2D_VAE.safetensors">Qwen2D_VAE</a></li>
@@ -247,6 +245,24 @@
         <ins><b>qwen_3_0.6b</b></ins>
       </p>
       <a href="https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors">bf16</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Krea2</b></td>
+    <td>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models">fp8_scaled</a></li>
+      </ul>
+    </td>
+    <td>
+      <p align="center">
+        <ins><b>qwen3vl_4b</b></ins>
+      </p>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/text_encoders">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/text_encoders">fp8_scaled</a></li>
+      </ul>
     </td>
   </tr>
   <tr>
