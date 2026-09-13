@@ -6,23 +6,24 @@
 
 > `Github Desktop` provides a simple **G**raphical **U**ser **I**nterface to easily clone / update / downgrade / switch branch for `git` repositories
 
-- Download and Install from the [Official Site](https://desktop.github.com/download/)
+- Download and install from the [Official Site](https://desktop.github.com/download/)
+- The UI will show the modified files and their differences ; non-developers can just ignore them
 
 <p align="center">
 <img width=512 src="./assets/tutorials/desktop.png">
 </p>
 
-- The UI will show the modified files and their differences; non-developers can just ignore them
 
 #### Add
 
 - If you already cloned a repository, go to `File/Add local repository...`, and give it the path to the folder
-- You can click on `Current repository` to change the repository to manage
 
 #### Clone
 
 - To clone *(**i.e.** download)* a new repository, go to `File/Clone repository...`, select the **URL** option, and give it the URL to the repository
-- You can click on `Current repository` to change the repository to manage
+
+> [!Tip]
+> Click on `Current repository` to change the repository to view / manage
 
 #### Update
 

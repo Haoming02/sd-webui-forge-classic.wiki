@@ -253,6 +253,7 @@
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models">bf16</a></li>
         <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models">fp8_scaled</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models">int8_convrot</a></li>
       </ul>
     </td>
     <td>
@@ -270,7 +271,7 @@
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models">bf16</a></li>
-        <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models">mxfp8</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models">int8_convrot</a></li>
       </ul>
     </td>
     <td>
