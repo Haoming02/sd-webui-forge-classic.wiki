@@ -253,7 +253,7 @@
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_bf16.safetensors">bf16</a></li>
-        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensorss">int8_convrot</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors">int8_convrot</a></li>
       </ul>
     </td>
     <td>
