@@ -1,33 +1,22 @@
 <table>
   <tr align="center">
     <th>Architecture</th>
-    <th>Checkpoint</th>
-    <th>UNet / DiT</th>
+    <th>Diffusion Model</th>
     <th>Text Encoder</th>
     <th>VAE</th>
   </tr>
   <tr align="center">
     <td><b>SD1</b></td>
-    <td><a href="https://civitai.com/models">CivitAI</a></td>
-    <td>N/A</td>
-    <td>N/A</td>
+    <td colspan="2"><a href="https://civitai.com/models">CivitAI</a></td>
     <td><a href="https://huggingface.co/stabilityai/sd-vae-ft-mse-original/blob/main/vae-ft-mse-840000-ema-pruned.safetensors">vae-ft-mse-840000</a></td>
   </tr>
   <tr align="center">
     <td><b>SDXL</b></td>
-    <td><a href="https://civitai.com/models">CivitAI</a></td>
-    <td>N/A</td>
-    <td>N/A</td>
+    <td colspan="2"><a href="https://civitai.com/models">CivitAI</a></td>
     <td><a href="https://huggingface.co/madebyollin/sdxl-vae-fp16-fix/blob/main/sdxl_vae.safetensors">sdxl-vae-fp16-fix</a></td>
   </tr>
   <tr>
     <td align="center"><b>Lumina-Image-2.0</b></td>
-    <td>
-      <ul>
-        <li><a href="https://huggingface.co/neta-art/Neta-Lumina/blob/main/neta-lumina-v1.0-all-in-one.safetensors">Neta-Lumina</a></li>
-        <li><a href="https://huggingface.co/duongve/NetaYume-Lumina-Image-2.0/blob/main/NetaYume_v4_all_in_one.safetensors">NetaYume-Lumina</a></li>
-      </ul>
-    </td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/neta-art/Neta-Lumina/blob/main/Unet/neta-lumina-v1.0.safetensors">Neta-Lumina</a></li>
@@ -51,12 +40,6 @@
     <td align="center"><b>Flux-Dev</b></td>
     <td>
       <ul>
-        <li><a href="https://huggingface.co/Comfy-Org/flux1-dev/blob/main/flux1-dev-fp8.safetensors">fp8</a></li>
-        <li><a href="https://huggingface.co/lllyasviel/flux1-dev-bnb-nf4/blob/main/flux1-dev-bnb-nf4-v2.safetensors">bnb-nf4-v2</a></li>
-      </ul>
-    </td>
-    <td>
-      <ul>
         <li><a href="https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev/blob/main/flux1-krea-dev.safetensors">bf16</a></li>
         <li><a href="https://huggingface.co/QuantStack/FLUX.1-Krea-dev-GGUF/tree/main">gguf</a></li>
         <li><a href="https://huggingface.co/nunchaku-tech/nunchaku-flux.1-krea-dev/tree/main">nunchaku</a></li>
@@ -77,7 +60,6 @@
   </tr>
   <tr>
     <td align="center"><b>Flux-Kontext</b></td>
-    <td rowspan="13" align="center">N/A</td>
     <td>
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/flux1-kontext-dev_ComfyUI/blob/main/split_files/diffusion_models/flux1-dev-kontext_fp8_scaled.safetensors">fp8_scaled</a></li>
@@ -265,6 +247,25 @@
         <li><a href="https://huggingface.co/Comfy-Org/Krea-2/tree/main/text_encoders">fp8_scaled</a></li>
       </ul>
     </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Qwen-Image-2.1</b></td>
+    <td>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_bf16.safetensors">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensorss">int8_convrot</a></li>
+      </ul>
+    </td>
+    <td>
+      <p align="center">
+        <ins><b>qwen3vl_8b</b></ins>
+      </p>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors">int8_convrot</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_w4a8.safetensors">w4a8</a></li>
+      </ul>
+    </td>
+    <td align="center"><a href="https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/vae/qwen_image_2.1_vae_bf16.safetensors">qwen_image_2.1_vae</a></td>
   </tr>
   <tr>
     <td align="center"><b>PiD</b></td>
