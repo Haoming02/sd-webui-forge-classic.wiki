@@ -105,7 +105,7 @@
         <li><a href="https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/blob/main/flux-2-klein-4b-fp8.safetensors">fp8_scaled</a></li>
       </ul>
     </td>
-    <td rowspan="3">
+    <td rowspan="4">
       <ul>
         <li><a href="https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b/blob/main/split_files/vae/flux2-vae.safetensors">flux2-vae</a></li>
         <li><a href="https://huggingface.co/black-forest-labs/FLUX.2-small-decoder/blob/main/full_encoder_small_decoder.safetensors">small_decoder</a></li>
@@ -144,6 +144,26 @@
         <ins><b>ministral-3-3b</b></ins>
       </p>
       <a href="https://huggingface.co/Comfy-Org/ERNIE-Image/blob/main/text_encoders/ministral-3-3b.safetensors">bf16</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Moss-Image</b></td>
+    <td>
+      <ul>
+        <li><b>[Base]</b> <a href="https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/diffusion_models/moss_image_base_bf16.safetensors">bf16</a></li>
+        <li><b>[Base]</b> <a href="https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/diffusion_models/moss_image_base_int8_convrot.safetensors">int8_convrot</a></li>
+        <li><b>[SFT]</b> <a href="https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/diffusion_models/moss_image_sft_bf16.safetensors">bf16</a></li>
+        <li><b>[SFT]</b> <a href="https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/diffusion_models/moss_image_sft_int8_convrot.safetensors">int8_convrot</a></li>
+      </ul>
+    </td>
+    <td>
+      <p align="center">
+        <ins><b>qwen3.5_9b</b></ins>
+      </p>
+      <ul>
+        <li><a href="https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/text_encoders/qwen3.5_9b_bf16.safetensors">bf16</a></li>
+        <li><a href="https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/text_encoders/qwen3.5_9b_int8_convrot.safetensors">int8_convrot</a></li>
+      </ul>
     </td>
   </tr>
   <tr>
@@ -302,3 +322,6 @@
 
 > [!Important]
 > For **Nunchaku**, download the `fp4` version when using a RTX 50+ GPU ; otherwise download the `int4` version
+
+> [!Warning]
+> **Nunchaku** and **GGUF** formats are not recommended...
